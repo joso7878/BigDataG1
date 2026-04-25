@@ -1,0 +1,19 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+  "database.user": "replicator",
+  "database.dbname": "bigdata",
+  "slot.name": "debezium_slot",
+  "publication.name": "dbz_publication",
+  "database.server.name": "postgres",
+  "database.port": "5432",
+  "plugin.name": "pgoutput",
+  "key.converter.schemas.enable": "false",
+  "topic.prefix": "postgres.bigdata.cdc",
+  "database.hostname": "postgres",
+  "database.password": "replicator123",
+  "value.converter.schemas.enable": "false",
+  "name": "postgres-cdc-connector",
+  "table.include.list": "public.teste",
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "key.converter": "org.apache.kafka.connect.json.JsonConverter"
+}
